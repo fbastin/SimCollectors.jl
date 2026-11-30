@@ -1,0 +1,9 @@
+[deps]
+ConcurrentSim = "6ed1e86c-fcaf-46a9-97e0-2b26a2cdb499"
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+RandomDataStreams = "dc077566-edc2-11e8-0ce0-7d758bb9a5d1"
+ResumableFunctions = "c5292f4c-5179-55e1-98c5-05642aab7184"
+SimCollectors = "f4aa239b-7e77-4f44-b6c1-800f7777e85e"
+
+[sources]
+SimCollectors = {path = ".."}

@@ -1,0 +1,32 @@
+name = "SimCollectors"
+uuid = "f4aa239b-7e77-4f44-b6c1-800f7777e85e"
+authors = ["Fabian Bastin"]
+version = "0.1.0"
+
+[deps]
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[weakdeps]
+ConcurrentSim = "6ed1e86c-fcaf-46a9-97e0-2b26a2cdb499"
+
+[extensions]
+SimCollectorsConcurrentSimExt = "ConcurrentSim"
+
+[compat]
+ConcurrentSim = "1.5"
+Distributions = "0.25"
+Printf = "1"
+Statistics = "1"
+julia = "1.10"
+
+[extras]
+ConcurrentSim = "6ed1e86c-fcaf-46a9-97e0-2b26a2cdb499"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+RandomDataStreams = "dc077566-edc2-11e8-0ce0-7d758bb9a5d1"
+ResumableFunctions = "c5292f4c-5179-55e1-98c5-05642aab7184"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["ConcurrentSim", "Random", "RandomDataStreams", "ResumableFunctions", "Test"]
